@@ -35,6 +35,8 @@ Nyami is a Python obfuscator that transforms your source code into a protected, 
 - **Number Convertor** - Converts numbers to hex/octal/binary
 - **Compress** - Not really obfuscation but makes files smaller
 - **Polymorphic Key Derivation** - Key is derived with a different logic each build
+- **Decompiler Breaker** - Breaks decompilers such as pylingual/pycdc
+- **Encryption Methods** - AES-256/XOR/ChaCha20/SHA-512/Custom
 
 ### 🔒 **Security Features**
 - **HWID Based Encryption** (optional) - Lock your code to specific hardware
