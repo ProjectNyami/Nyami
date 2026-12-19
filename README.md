@@ -40,8 +40,8 @@ Nyami supports Python targets from **3.10 through 3.14**. Every plan uses the sa
 
 | File | Purpose |
 |---|---|
-| [`obf-test.py`](./obf-test.py) | Current standard protected Python test artifact |
-| [`obf-test-pytoc.py`](./obf-test-pytoc.py) | Current PYTOC-oriented protected test artifact |
+| [`obf-test.py`](./obf-test.py) | Current standard protected Python test artifact (CPython 3.14, Windows x64) |
+| [`obf-test-pytoc.py`](./obf-test-pytoc.py) | PYTOC-oriented protected test artifact (CPython 3.14, Windows x64) |
 
 These files are intentionally committed as artifacts. They are not meant to be edited, executed blindly, or used as application templates.
 
@@ -62,8 +62,7 @@ git clone https://github.com/ProjectNyami/Nyami.git
 cd Nyami
 
 # Inspect an artifact before executing anything.
-python -m hashlib obf-test.py
-python -m hashlib obf-test-pytoc.py
+sha256sum obf-test.py obf-test-pytoc.py
 ```
 
 ## What to evaluate
