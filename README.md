@@ -12,7 +12,7 @@
 
   [![Website](https://img.shields.io/badge/Website-nyami.cc-7c3aed?style=for-the-badge)](https://nyami.cc)
   [![Documentation](https://img.shields.io/badge/Docs-Quickstart-1f6feb?style=for-the-badge)](https://nyami.cc/docs/quickstart)
-  [![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/obfuscate)
+  [![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.nyami.cc)
 
   [**Start free →**](https://nyami.cc/auth/register) · [How it works](https://nyami.cc/how-it-works) · [Pricing](https://nyami.cc/pricing) · [Documentation](https://nyami.cc/docs/quickstart)
 </div>
@@ -21,7 +21,7 @@
 
 This repository contains **public Nyami test artifacts**. They exist so developers and security researchers can inspect current protection output with their own tooling before deciding whether Nyami is suitable for their software.
 
-> Nyami is not an open-source obfuscator. The service, dashboard, CLI, and API are available at [nyami.cc](https://nyami.cc). This repository is for transparent testing and release-output examples.
+> Nyami is not an open-source obfuscator. The service, dashboard, and API are available at [nyami.cc](https://nyami.cc). This repository is for transparent testing and release-output examples.
 
 ## What Nyami does
 
@@ -32,7 +32,7 @@ Nyami protects distributed Python software through a multi-stage pipeline design
 | **Code transformation** | Bytecode encryption, string encryption, function and variable transformation, control-flow flattening, and polymorphic builds |
 | **Runtime defense** | Integrity checks, anti-tamper controls, configurable anti-debugging, and anti-monkey-patching defenses |
 | **Distribution controls** | Optional HWID binding, time-limited execution, version controls, and public API preservation |
-| **Build workflow** | Dashboard, CLI, HTTP API, CI/CD integration, PyInstaller support, and PYTOC compilation workflows |
+| **Build workflow** | Dashboard, HTTP API, CI/CD integration, PyInstaller support, and PYTOC compilation workflows |
 
 Nyami supports Python targets from **3.10 through 3.14**. Every plan uses the same protection pipeline; API plans additionally enable external API keys for automated release workflows.
 
@@ -87,11 +87,11 @@ Nyami is designed to increase the time, expertise, and cost required to inspect,
 
 You do not need to commit proprietary code to GitHub to test Nyami.
 
-1. [Create an account](https://nyami.cc/auth/register) and receive five free build tokens with no card required.
+1. [Create an account](https://nyami.cc/auth/register) and confirm your email (or sign in with Discord) to receive five free build credits with no card required.
 2. Upload a representative `.py` file through the dashboard.
 3. Choose the target Python version and a protection preset.
 4. Download the completed artifact and test it in the same environment used for your release.
-5. Use the [quickstart](https://nyami.cc/docs/quickstart) or [Discord](https://discord.gg/obfuscate) if your project has packaging or compatibility requirements.
+5. Use the [quickstart](https://nyami.cc/docs/quickstart) or [Discord](https://discord.nyami.cc) if your project has packaging or compatibility requirements.
 
 <div align="center">
   <a href="https://nyami.cc/auth/register">
@@ -133,7 +133,7 @@ Need help protecting a legitimate Python release, testing a difficult PyInstalle
 
 <div align="center">
 
-[![Join Nyami Discord](https://img.shields.io/badge/Join_the_Nyami_Discord-discord.gg%2Fobfuscate-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/obfuscate)
+[![Join Nyami Discord](https://img.shields.io/badge/Join_the_Nyami_Discord-discord.nyami.cc-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.nyami.cc)
 
 [Website](https://nyami.cc) · [Features](https://nyami.cc/features) · [How it works](https://nyami.cc/how-it-works) · [Pricing](https://nyami.cc/pricing) · [Docs](https://nyami.cc/docs/quickstart)
 
