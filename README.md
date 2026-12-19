@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://nyami.cc">
-    <img src="https://nyami.cc/opengraph-image" alt="Nyami — Python Protection" width="100%" />
+  <a href="https://www.nyami.cc">
+    <img src="https://www.nyami.cc/opengraph-image" alt="Nyami — Python Protection" width="100%" />
   </a>
 
   <br />
@@ -10,18 +10,18 @@
 
   **Compile, encrypt, transform, and harden Python releases in one pipeline.**
 
-  [![Website](https://img.shields.io/badge/Website-nyami.cc-7c3aed?style=for-the-badge)](https://nyami.cc)
-  [![Documentation](https://img.shields.io/badge/Docs-Quickstart-1f6feb?style=for-the-badge)](https://nyami.cc/docs/quickstart)
+  [![Website](https://img.shields.io/badge/Website-nyami.cc-7c3aed?style=for-the-badge)](https://www.nyami.cc)
+  [![Documentation](https://img.shields.io/badge/Docs-Quickstart-1f6feb?style=for-the-badge)](https://www.nyami.cc/docs/quickstart)
   [![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.nyami.cc)
 
-  [**Start free →**](https://nyami.cc/auth/register) · [How it works](https://nyami.cc/how-it-works) · [Pricing](https://nyami.cc/pricing) · [Documentation](https://nyami.cc/docs/quickstart)
+  [**Start free →**](https://www.nyami.cc/auth/register) · [How it works](https://www.nyami.cc/how-it-works) · [Pricing](https://www.nyami.cc/pricing) · [Documentation](https://www.nyami.cc/docs/quickstart)
 </div>
 
 ---
 
 This repository contains **public Nyami test artifacts**. They exist so developers and security researchers can inspect current protection output with their own tooling before deciding whether Nyami is suitable for their software.
 
-> Nyami is not an open-source obfuscator. The service, dashboard, and API are available at [nyami.cc](https://nyami.cc). This repository is for transparent testing and release-output examples.
+> Nyami is not an open-source obfuscator. The service, dashboard, and API are available at [nyami.cc](https://www.nyami.cc). This repository is for transparent testing and release-output examples.
 
 ## What Nyami does
 
@@ -42,6 +42,8 @@ Nyami supports Python targets from **3.10 through 3.14**. Every plan uses the sa
 |---|---|
 | [`obf-test.py`](./obf-test.py) | Current standard protected Python test artifact (CPython 3.14, Windows x64) |
 | [`obf-test-pytoc.py`](./obf-test-pytoc.py) | PYTOC-oriented protected test artifact (CPython 3.14, Windows x64) |
+
+Published hashes and a testing checklist are at [www.nyami.cc/proof](https://www.nyami.cc/proof).
 
 These files are intentionally committed as artifacts. They are not meant to be edited, executed blindly, or used as application templates.
 
@@ -86,14 +88,14 @@ Nyami is designed to increase the time, expertise, and cost required to inspect,
 
 You do not need to commit proprietary code to GitHub to test Nyami.
 
-1. [Create an account](https://nyami.cc/auth/register) and confirm your email (or sign in with Discord) to receive five free build credits with no card required.
+1. [Create an account](https://www.nyami.cc/auth/register) and confirm your email (or sign in with Discord) to receive five free build credits with no card required.
 2. Upload a representative `.py` file through the dashboard.
 3. Choose the target Python version and a protection preset.
 4. Download the completed artifact and test it in the same environment used for your release.
-5. Use the [quickstart](https://nyami.cc/docs/quickstart) or [Discord](https://discord.nyami.cc) if your project has packaging or compatibility requirements.
+5. Use the [quickstart](https://www.nyami.cc/docs/quickstart) or [Discord](https://discord.nyami.cc) if your project has packaging or compatibility requirements.
 
 <div align="center">
-  <a href="https://nyami.cc/auth/register">
+  <a href="https://www.nyami.cc/auth/register">
     <img alt="Test Nyami free" src="https://img.shields.io/badge/TEST_NYAMI_FREE-5_BUILD_TOKENS-7c3aed?style=for-the-badge" />
   </a>
 </div>
@@ -118,7 +120,7 @@ Build source
     └──► Publish release artifact
 ```
 
-Keep API keys in your CI secret store. Never commit an API key to a repository, include it in a client-side application, or put it in a query string. See the [API quickstart](https://nyami.cc/docs/quickstart) for request formats, target versions, settings, concurrency, and rate limits.
+Keep API keys in your CI secret store. Never commit an API key to a repository, include it in a client-side application, or put it in a query string. See the [API quickstart](https://www.nyami.cc/docs/quickstart) for request formats, target versions, settings, concurrency, and rate limits.
 
 ## Responsible use
 
@@ -134,6 +136,6 @@ Need help protecting a legitimate Python release, testing a difficult PyInstalle
 
 [![Join Nyami Discord](https://img.shields.io/badge/Join_the_Nyami_Discord-discord.nyami.cc-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.nyami.cc)
 
-[Website](https://nyami.cc) · [Features](https://nyami.cc/features) · [How it works](https://nyami.cc/how-it-works) · [Pricing](https://nyami.cc/pricing) · [Docs](https://nyami.cc/docs/quickstart)
+[Website](https://www.nyami.cc) · [Features](https://www.nyami.cc/features) · [How it works](https://www.nyami.cc/how-it-works) · [Pricing](https://www.nyami.cc/pricing) · [Docs](https://www.nyami.cc/docs/quickstart)
 
 </div>
