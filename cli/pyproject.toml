@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyami-cli"
+version = "0.2.9"
+description = "Command-line client and interactive TUI for the Nyami Python protection API"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Nyami" }]
+keywords = ["python", "obfuscator", "protection", "cli", "tui", "nyami"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Security",
+    "Topic :: Software Development :: Build Tools",
+]
+dependencies = ["textual==6.5.0"]
+
+[project.optional-dependencies]
+pyinstaller = ["pyinstaller==6.21.0"]
+nuitka = ["nuitka==4.3.1"]
+
+[project.urls]
+Homepage = "https://www.nyami.cc"
+Documentation = "https://www.nyami.cc/docs"
+Source = "https://github.com/ProjectNyami/Nyami/tree/main/cli"
+Changelog = "https://github.com/ProjectNyami/Nyami/blob/main/cli/CHANGELOG.md"
+Issues = "https://github.com/ProjectNyami/Nyami/issues"
+
+[project.scripts]
+nyami = "nyami.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nyami*"]
